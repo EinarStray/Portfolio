@@ -1,0 +1,70 @@
+@use "../abstracts/constants";
+@use "../abstracts/mixins";
+
+%transition {
+  transition: all 0.2s ease-in-out;
+}
+
+.faq {
+  background-color: constants.$color-background-dark;
+}
+
+.faq__wrapper {
+  max-height: 72.4rem;
+  padding: 6rem 2rem;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 4rem;
+}
+
+.faq__description {
+  flex: 0 0 48.57%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: 1.2rem;
+}
+
+.faq__title {
+  color: constants.$color-text-light;
+  margin: 0;
+}
+
+.faq__text {
+  @include mixins.font(400, 1.6rem, 2.4rem, Mulish);
+  color: constants.$color-text-light;
+}
+
+.faq__accordion__item {
+  border-bottom: 1px solid constants.$color-text-light;
+}
+
+.accordion__title {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+  color: constants.$color-text-light;
+  @extend %transition;
+  &:hover {
+    color: constants.$color-active;
+  }
+}
+
+.faq__accordion__question {
+  @include mixins.font(400, 2rem, 2.8rem, Oswald);
+  height: 6.3rem;
+  padding: 1.8rem 0 1.8rem;
+}
+
+.faq__accordion__answer {
+  @include mixins.font(400, 1.6rem, 2.4rem, Mulish);
+  color: constants.$color-text-light;
+  padding-bottom: 2rem;
+}
+
+.hidden {
+  display: none;
+}

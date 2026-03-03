@@ -1,0 +1,30 @@
+@use "../abstracts/constants";
+@use "../abstracts/mixins";
+
+html {
+  font-size: 10px;
+}
+
+body {
+  @include mixins.font(400, 1.6rem, 2.4rem, Mulish)
+}
+
+h1 {
+  @include mixins.font(300, 11.6rem, 13.2rem, Oswald);
+  text-transform: uppercase;
+  color: constants.$color-text-light;
+}
+
+h2 {
+  @include mixins.font(400, 3.2rem, 4rem, Oswald);
+  text-transform: uppercase;
+}
+
+h3 {
+  @include mixins.font(400, 2rem, 2.8rem, Oswald);
+  text-transform: uppercase;
+}
+
+p, h3, ul {
+  margin: 0;
+}

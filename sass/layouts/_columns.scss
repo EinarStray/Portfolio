@@ -1,0 +1,39 @@
+@use "../abstracts/mixins";
+
+.layout-aside-columns {
+  @include mixins.columns($width: 4.2%, $gap: 20px);
+
+  .layout-hero-columns {
+    flex-basis: 94.4%;
+  }
+}
+
+.layout-hero-columns {
+  @include mixins.columns($width: 54.4%, $gap: 2.9%);
+
+  .hero-content__example {
+    flex-basis: 16.2%;
+  }
+
+  .selfie {
+    flex-basis: 20.6%;
+  }
+
+  padding: 0 20px;
+}
+
+.layout-2-columns {
+  @include mixins.columns($width: 40.5%, $gap: 60px);
+}
+
+.layout-3-columns {
+  @include mixins.columns($width: 31.3%, $gap: 40px, $align: flex-start);
+}
+
+.layout-4-columns {
+  @include mixins.columns($width: 19%, $gap: 4rem);
+}
+
+.contacts-2-column {
+  @include mixins.columns($width: 49.5%, $gap: 8px);
+}

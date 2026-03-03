@@ -1,0 +1,23 @@
+@use "../abstracts/constants";
+@use "../abstracts/mixins";
+
+.about__wrapper {
+  max-height: 74.8rem;
+  padding: 60px 20px;
+}
+
+.about__item {
+  display: flex;
+  flex-flow: column nowrap;
+  gap: 40px;
+}
+
+.about-item__text {
+  display: flex;
+  flex-flow: column nowrap;
+  gap: 12px;
+}
+
+.about-item__title, .about-item_description {
+  margin: 0;
+}

@@ -1,0 +1,83 @@
+@use "../abstracts/constants";
+@use "../abstracts/mixins";
+
+%transition {
+  transition: all 0.2s ease-in-out;
+}
+
+.price__wrapper {
+  max-height: 73.6rem;
+  padding: 60px 20px;
+}
+
+.price__title {
+  margin: 0 0 12px 0;
+}
+
+.price__description {
+  margin: 0 0 40px 0;
+}
+
+.layout-4-columns {
+  max-height: 50rem;
+}
+
+.price__item {
+  padding: 2.3rem;
+  width: 32rem;
+  height: 50rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border: 1px solid black;
+  @extend %transition;
+  &:hover {
+    border-color: constants.$color-active;
+    .price__button .button {
+      background: constants.$color-active;
+      color: constants.$color-text-dark;
+    }
+  }
+}
+
+.price-item__description {
+  display: flex;
+  flex-flow: column nowrap;
+  gap: 1.2rem;
+}
+
+.price__list {
+  padding-left: 0;
+}
+
+.price__list li {
+  @include mixins.font(400, 1.6rem, 2.4rem, Mulish);
+  position: relative;
+  padding-left: 12px;
+}
+
+.price__list li::marker {
+  content: "";
+}
+
+.price__list li::before {
+  content: "";
+  position: absolute;
+  width: 6px;
+  height: 6px;
+  background: constants.$color-text-dark;
+  left: 0;
+  top: 9px;
+}
+
+.price__list li:not(:last-child) {
+  margin-bottom: 4px;
+}
+
+.cost {
+  @include mixins.font(400, 1.6rem, 2.4rem, Oswald);
+}
+
+.price__button p {
+  @include mixins.font(400, 1.6rem, 2rem, Mulish, $style: italic);
+}

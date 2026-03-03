@@ -1,0 +1,35 @@
+@use "../abstracts/constants";
+@use "../abstracts/mixins";
+
+%transition {
+  transition: all 0.2s ease-in-out;
+}
+
+.navigation {
+  display: flex;
+  @include mixins.font(400, 1.6rem, 2.4rem, Oswald);
+}
+
+.navigation__link {
+  list-style: none;
+  padding: 18px 20px;
+  text-transform: uppercase;
+  cursor: pointer;
+  @extend %transition;
+  &:hover {
+    color: constants.$color-active;
+  }
+}
+
+.contact__link {
+  list-style: none;
+  padding: 18px 20px;
+  text-transform: uppercase;
+  text-wrap: nowrap;
+  cursor: pointer;
+  @extend %transition;
+  color: constants.$color-text-light;
+  &:hover {
+    color: constants.$color-active;
+  }
+}

@@ -1,0 +1,117 @@
+@use "../abstracts/constants";
+@use "../abstracts/mixins";
+
+.hero {
+  background-color: constants.$color-background-dark;
+}
+
+.hero__wrapper {
+  max-height: 92.2rem;
+  padding-top: 6rem;
+}
+
+.aside {
+  width: 60px;
+  padding: 0 22px;
+  display: flex;
+  flex-wrap: nowrap;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  @include mixins.font(500, 1.2rem, 1.6rem, Mulish);
+  color: constants.$color-text-light;
+}
+
+.aside__award {
+  text-wrap: nowrap;
+  rotate: -90deg;
+}
+
+.aside__year {
+  rotate: -90deg;
+  margin-bottom: -62px;
+}
+
+.aside__line {
+  background-image: url("../../img/icons/line_big.svg");
+  width: 1px;
+  height: 536px;
+  display: inline-block;
+  margin-bottom: 5px;
+  margin-top: 67px;
+}
+
+.hero-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 160px;
+  padding: 160px 0 60px;
+  margin-right: 22px;
+}
+
+.hero-info__overview {
+  max-height: 458px;
+}
+
+.hero-numbers {
+  max-width: 341px;
+  max-height: 86px;
+}
+
+.hero-numbers__info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  padding-left: 2px;
+  max-height: 86px;
+}
+
+.hero__number {
+  margin: 0 auto 8px;
+  @include mixins.font(300, 4.8rem, 5.4rem, Oswald);
+  color: constants.$color-text-light;
+}
+
+.hero__description {
+  margin: 0;
+  @include mixins.font(400, 1.6rem, 2.4rem, Mulish);
+  color: constants.$color-text-light;
+  text-wrap: nowrap;
+}
+
+.hero__title {
+  margin: 40px 0;
+}
+
+.hero__text {
+  max-width: 310px;
+  @include mixins.font(400, 2rem, 2.8rem, Oswald);
+  text-transform: uppercase;
+  color: constants.$color-text-light;
+}
+
+.hero-content__example {
+  padding-top: 5px;
+}
+
+.selfie {
+  padding: 6rem 0 60px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 29.6rem;
+}
+
+.selfie__description {
+  @include mixins.font(400, 1.6rem, 2.4rem, Mulish);
+  text-align: right;
+  color: constants.$color-text-light;
+  max-width: 220px;
+  max-height: 72px;
+  margin: 0;
+}

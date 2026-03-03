@@ -1,0 +1,15 @@
+@use "../abstracts/constants";
+
+%transition {
+  transition: all 0.2s ease-in-out;
+}
+
+.logo-path {
+  @extend %transition;
+}
+
+.logo-svg:hover {
+  .logo-path {
+    fill: constants.$color-text-light;
+  }
+}
